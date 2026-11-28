@@ -1,0 +1,127 @@
+@media (max-width: 1060px) {
+  :root { --section-space: 72px; }
+  .desktop-nav { gap: 19px; }
+  .about__details { grid-template-columns: 20% 1fr; gap: 30px; margin-top: 105px; }
+  .feature-list { gap: 25px; }
+  .clinic-card, .consult-card { min-height: 440px; }
+  .consult-card { padding: 32px; }
+  .consult-card__copy { padding-top: 150px; }
+  .featured-review__copy { padding: 45px 40px; }
+  .featured-review blockquote { margin-bottom: 45px; }
+  .team-card { flex-basis: calc((100% - 24px) / 3); }
+  .footer-top { grid-template-columns: 1.15fr .9fr .9fr 1.15fr; gap: 25px; }
+}
+
+@media (max-width: 810px) {
+  :root { --gutter: 6px; --section-space: 62px; }
+  .site-header { padding: 6px 6px 0; }
+  .nav-shell { min-height: 66px; padding: 0 19px; }
+  .brand { font-size: 23px; }
+  .desktop-nav, .nav-book { display: none; }
+  .menu-toggle { display: block; margin-left: auto; }
+  .menu-toggle[aria-expanded="true"] i:first-of-type { transform: translateY(3px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] i:last-of-type { transform: translateY(-3px) rotate(-45deg); }
+  .hero { min-height: 600px; margin-top: 6px; }
+  .hero__image { object-position: 61% center; }
+  .hero__shade { background: linear-gradient(90deg, rgba(4,8,5,.72), rgba(4,8,5,.26) 88%), linear-gradient(0deg, rgba(0,0,0,.23), transparent 54%); }
+  .hero__content { padding: 62px 31px; }
+  .hero h1 { max-width: 510px; font-size: clamp(48px, 8vw, 66px); }
+  .hero__content > p:not(.eyebrow) { max-width: 430px; margin-bottom: 28px; font-size: 16px; }
+  .rating-card--hero { left: 30px; bottom: 28px; }
+  .section { padding: var(--section-space) 28px; }
+  .about { min-height: 0; }
+  .about__intro { grid-template-columns: 115px 1fr; gap: 24px; }
+  .years-mark b { font-size: 24px; }
+  .about__lead { font-size: clamp(28px, 5.5vw, 44px); }
+  .about__details { grid-template-columns: 1fr; gap: 43px; margin-top: 72px; }
+  .feature-list { grid-template-columns: repeat(3, 1fr); }
+  .clinic-cards { grid-template-columns: 1fr 1fr; gap: 6px; margin: 6px 6px 0; }
+  .clinic-card, .consult-card { min-height: 440px; }
+  .clinic-card__overlay { left: 25px; bottom: 25px; }
+  .consult-card > img { width: 64%; top: 15px; }
+  .consult-card__copy { padding-top: 140px; }
+  .consult-card h2 { font-size: 27px; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .service-card { min-height: 385px; }
+  .featured-review { grid-template-columns: .85fr 1fr; min-height: 490px; }
+  .featured-review__image { margin: 28px 0 28px 28px; }
+  .featured-review__copy { padding: 32px; }
+  .featured-review blockquote { font-size: 29px; }
+  .benefits { gap: 6px; margin: 6px; padding: 64px 0; }
+  .benefit-card { min-height: 300px; padding: 27px 24px; }
+  .benefit-card .feature-icon { margin-bottom: 70px; }
+  .case-grid { gap: 13px; }
+  .case-photo { height: 200px; }
+  .case-card blockquote { min-height: 167px; font-size: 14px; }
+  .footer-top { grid-template-columns: repeat(2, 1fr); gap: 45px 28px; }
+}
+
+@media (max-width: 590px) {
+  :root { --section-space: 56px; }
+  .panel { border-radius: 14px; }
+  .hero { min-height: 610px; }
+  .hero__image { object-position: 58% center; }
+  .hero__shade { background: linear-gradient(90deg, rgba(4,8,5,.76), rgba(4,8,5,.18) 110%), linear-gradient(0deg, rgba(0,0,0,.33), transparent 70%); }
+  .hero__content { padding: 45px 23px; }
+  .hero h1 { font-size: clamp(43px, 13vw, 55px); line-height: 1.05; }
+  .hero__content > p:not(.eyebrow) { max-width: 305px; margin: 15px 0 25px; font-size: 14px; }
+  .hero .button { min-height: 50px; padding: 0 21px; }
+  .rating-card { gap: 8px; padding: 8px 10px; }
+  .rating-card strong { font-size: 12px; }
+  .rating-card span { font-size: 11px; }
+  .rating-card b { font-size: 12px; }
+  .avatar-stack img { width: 28px; height: 28px; }
+  .rating-card--hero { left: 20px; right: 12px; bottom: 20px; justify-content: flex-start; }
+  .section { padding-inline: 22px; }
+  .about__intro { grid-template-columns: 1fr; }
+  .years-mark { display: flex; align-items: end; gap: 16px; max-width: none; }
+  .years-mark > div:last-child { margin: 0; }
+  .about__lead { font-size: 30px; }
+  .about__details { margin-top: 50px; gap: 31px; }
+  .feature-list { grid-template-columns: 1fr; gap: 28px; }
+  .feature-item { display: grid; grid-template-columns: 63px 1fr; column-gap: 18px; }
+  .feature-item .feature-icon { grid-row: span 2; margin: 0; }
+  .feature-item h2 { align-self: end; }
+  .feature-item p { align-self: start; }
+  .clinic-cards { grid-template-columns: 1fr; }
+  .clinic-card, .consult-card { min-height: 386px; }
+  .consult-card { padding: 27px 24px; }
+  .consult-card__copy { max-width: 277px; padding-top: 128px; }
+  .consult-card h2 { font-size: 28px; }
+  .consult-card > img { width: 55%; top: 5px; }
+  .section-heading { align-items: start; flex-direction: column; margin-bottom: 28px; }
+  .section-heading--center { align-items: center; text-align: center; }
+  .section-heading h2 { font-size: 37px; }
+  .services { padding-bottom: 62px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card { min-height: 310px; }
+  .service-card p { max-height: 80px; margin-top: 5px; opacity: 1; }
+  .featured-review { grid-template-columns: 1fr; }
+  .featured-review__image { min-height: 370px; margin: 22px 22px 0; }
+  .featured-review__copy { padding: 34px 25px 35px; }
+  .featured-review blockquote { margin-bottom: 30px; font-size: 28px; }
+  .tag-row { margin-top: 24px; }
+  .team-viewport { margin-right: -22px; }
+  .team-card { flex-basis: calc(100% - 50px); }
+  .carousel-controls { margin: 24px 0 47px; }
+  .promise p { font-size: 28px; }
+  .benefits { grid-template-columns: 1fr; padding: 52px 0; }
+  .benefits__heading { margin-bottom: 22px; }
+  .benefit-card { min-height: 260px; padding: 30px 24px; }
+  .benefit-card .feature-icon { margin-bottom: 42px; }
+  .cases .section-heading { margin-bottom: 33px; }
+  .case-grid { grid-template-columns: 1fr; gap: 45px; }
+  .case-photo { height: 260px; }
+  .case-card blockquote { min-height: 0; margin-bottom: 14px; font-size: 15px; }
+  .final-cta { min-height: 590px; }
+  .final-cta > img { object-position: 63% center; }
+  .final-cta__shade { background: linear-gradient(90deg, rgba(7,9,5,.78), rgba(7,9,5,.19) 100%); }
+  .final-cta__content { padding: 60px 25px; }
+  .final-cta h2 { font-size: 40px; }
+  .site-footer { padding: 51px 25px 21px; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 38px 20px; padding-bottom: 45px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; }
+  .booking-dialog { padding: 34px 23px 25px; }
+  .booking-dialog h2 { font-size: 32px; }
+}
